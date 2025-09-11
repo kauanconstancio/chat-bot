@@ -30,7 +30,8 @@ export function Chat() {
       <CardHeader>
         <CardTitle className="text-2xl font-bold text-white">Chat AI</CardTitle>
         <CardDescription className="text-xs text-gray-200">
-          Esse chat é todo funcional, porém minha API Key nao possui créditos para requisiçoes
+          Esse chat é todo funcional, porém minha API Key (Open AI) nao possui
+          créditos para requisiçoes
         </CardDescription>
       </CardHeader>
 
